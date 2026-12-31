@@ -1,0 +1,14 @@
+name: Required DCO
+
+on:
+  pull_request:
+  merge_group:
+    types: [checks_requested]
+
+permissions:
+  contents: read
+
+jobs:
+  dco:
+    if: true
+    uses: Xynoros/.github/.github/workflows/dco.yml@81c75de720eb32f83d2fab44abe0ff582aaba3e7
